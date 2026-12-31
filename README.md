@@ -43,6 +43,67 @@ The system follows a client-server architecture consisting of three main layers:
 2. **Application Layer:** Flask backend handling authentication, face recognition, attendance operations, and session management.
 3. **Data Layer:** Local storage for facial encodings and attendance records.
 
+## System Architecture Diagram
+
+The following diagram illustrates the overall architecture and workflow of the iAttend system.
+
+```mermaid
+flowchart TD
+    A[Teacher / Student] --> B[Flask Web Application]
+
+    B --> C{User Interface}
+
+    C --> D[Teacher Dashboard]
+    C --> E[Student Dashboard]
+
+    D --> F[Teacher Authentication]
+    F --> G[Student Registration]
+    F --> H[Subject Selection]
+
+    G --> I[Student Face Images]
+    I --> J[Face Encoding]
+    J --> K[Stored Facial Encodings]
+
+    H --> L[Start Attendance Session]
+    L --> M[Live Camera Feed]
+    M --> N[OpenCV Frame Processing]
+    N --> O[Face Detection and Recognition]
+
+    K --> O
+
+    O --> P[Euclidean Distance Matching]
+    P --> Q{Face Recognized?}
+
+    Q -->|Yes| R[Duplicate Check]
+    Q -->|No| S[Continue Detection]
+
+    R --> T[Mark Attendance]
+    T --> U[Attendance Records]
+    U --> V[CSV / Local Storage]
+
+    V --> W[Pandas Data Processing]
+    W --> E
+    W --> X[Subject-wise Attendance Summary]
+    W --> Y[Attendance Analytics]
+```
+
+### Architecture Components
+
+| Component | Responsibility |
+|---|---|
+| Flask | Backend and application routing |
+| OpenCV | Live camera and frame processing |
+| face_recognition / Dlib | Face detection and encoding |
+| Euclidean Distance | Facial identity matching |
+| Pickle | Facial encoding persistence |
+| Pandas | Attendance analysis |
+| CSV | Attendance record storage |
+| HTML / CSS | Web interface |
+
+**Recognition threshold:** 0.5
+
+**Note:** Facial liveness detection was explored but was not integrated into the final implementation.
+
 ## How It Works
 
 1. Teachers register students by uploading their facial images.
