@@ -119,26 +119,26 @@ Open the local Flask address displayed in the terminal in your web browser.
 
 ## Application Screenshots
 
-### 1. Landing Page
-![iAttend Landing Page](screenshots/landing-page.png)
+### Landing Page
+![iAttend Landing Page](screenshots/landing_page.png)
 
-### 2. Teacher Login
-![Teacher Login](screenshots/teacher-login.png)
+### Teacher Login
+![Teacher Login](screenshots/teacher_login.png)
 
-### 3. Teacher Dashboard
-![Teacher Dashboard](screenshots/teacher-dashboard.png)
+### Teacher Dashboard
+![Teacher Dashboard](screenshots/teacher_dashboard.png)
 
-### 4. Attendance Records
-![Attendance Records](screenshots/attendance-records.png)
+### Real-Time Face Recognition
+![Face Recognition](screenshots/face_recognition.png)
 
-### 5. Student Dashboard
-![Student Dashboard](screenshots/student-dashboard.png)
+### Attendance Records
+![Attendance Records](screenshots/attendance_record.png)
 
-### 6. Attendance Analytics
-![Attendance Analytics](screenshots/attendance-analytics.png)
+### Student Attendance Dashboard
+![Student Dashboard](screenshots/student_dashboard.png)
 
-### 7. Subject-wise Attendance Summary
-![Subject-wise Attendance Summary](screenshots/subject-summary.png)
+### Student Attendance Report
+![Student Attendance Report](screenshots/studentpageview2.png)
 
 ## Performance Evaluation
 
