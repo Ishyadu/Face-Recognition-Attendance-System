@@ -117,6 +117,29 @@ python app.py
 
 Open the local Flask address displayed in the terminal in your web browser.
 
+## Application Screenshots
+
+### 1. Landing Page
+![iAttend Landing Page](screenshots/landing-page.png)
+
+### 2. Teacher Login
+![Teacher Login](screenshots/teacher-login.png)
+
+### 3. Teacher Dashboard
+![Teacher Dashboard](screenshots/teacher-dashboard.png)
+
+### 4. Attendance Records
+![Attendance Records](screenshots/attendance-records.png)
+
+### 5. Student Dashboard
+![Student Dashboard](screenshots/student-dashboard.png)
+
+### 6. Attendance Analytics
+![Attendance Analytics](screenshots/attendance-analytics.png)
+
+### 7. Subject-wise Attendance Summary
+![Subject-wise Attendance Summary](screenshots/subject-summary.png)
+
 ## Performance Evaluation
 
 According to the project's Phase II experimental report, the system achieved the following results:
