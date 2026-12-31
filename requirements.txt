@@ -1,0 +1,10 @@
+flask
+opencv-python-headless
+numpy
+pandas
+insightface[all]
+scikit-learn
+tqdm
+matplotlib
+torch>=2.0
+onnxruntime-gpu; platform_system != "Windows"
