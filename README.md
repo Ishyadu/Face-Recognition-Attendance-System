@@ -120,7 +120,7 @@ Open the local Flask address displayed in the terminal in your web browser.
 ## Application Screenshots
 
 ### Landing Page
-![iAttend Landing Page](screenshots/landing page.png)
+![iAttend Landing Page](screenshots/landing_page.png)
 
 ### Teacher Login
 ![Teacher Login](screenshots/teacher_login.png)
